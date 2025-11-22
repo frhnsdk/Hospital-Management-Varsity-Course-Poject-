@@ -15,13 +15,14 @@ A simple console-based Hospital Patient Management System written in C. This app
 	 - Make sure you have a C compiler (e.g., GCC via MinGW-w64) installed and available in your PATH.
 	 - Example command:
 		 ```powershell
-		 gcc main.c -o main
+		 gcc main.c -o Hospital.exe
 		 ```
 2. **Run the Program**
 	 - In your terminal, run:
 		 ```powershell
-		 .\main
+		 .\Hospital.exe
 		 ```
+	 - If using Code::Blocks, the output will be in `bin/Debug/Hospital.exe` or `bin/Release/Hospital.exe`.
 3. **Menu Options**
 	 - On startup, you will see a menu:
 		 - `1. Add Patients`: Add new patient records.
@@ -32,17 +33,19 @@ A simple console-based Hospital Patient Management System written in C. This app
 		 - `0. Exit`: Save and exit the program.
 
 ## Data Persistence
-- Patient data is saved in `patients.txt` in the same directory.
+- Patient data is saved in `patients.txt` in the same directory as the executable.
 - Data is loaded automatically when the program starts.
 
 ## Requirements
 - C compiler (GCC recommended)
-- Windows, Linux, or macOS terminal
+- Windows terminal (tested), should also work on Linux or macOS
 
 ## Notes
 - This is a console-only application (no GUI).
 - Maximum 100 patient records supported.
 - All data is stored locally in `patients.txt`.
+- Main source file: `main.c`
+- Project file for Code::Blocks: `Hospital.cbp`
 
 ## Author
 - Farhan Sadik
